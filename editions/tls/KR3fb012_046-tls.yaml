@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/46
+seq: 46
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 戊申立春考證一卷兩江總督採進本明邢雲路撰雲路有古今律厯考已著錄萬厯三十六年戊申欽天監推十二月二十一日已卯子正立春雲路立表推之謂當在二十日戊寅亥初由元統大統厯輕攺郭守敬授時法測騐俱差遂詳爲考證以成此書葢其官蘭州時所作也陶珽續説郛亦載此書但題曰立春考證刪其戊申二字已爲舛謬又因雲路字士登遂誤以邢雲爲地名刪此二字但題曰路士登撰益足資笑噱矣
+  hash: sha256:f6ab24cb2d46ac39083b50087d8c8973494d32fd4040e64ccee40aa27ad61cd8
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:2c5458169009d3abea37a51480d7c3094447cf7421ab2c68c626260f4759d439

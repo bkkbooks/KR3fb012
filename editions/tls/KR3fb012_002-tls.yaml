@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/2
+seq: 2
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 邢使君律曆考丙午年余見之上郡才十之五六業為之叙眀年使君以全書視余𣈆中余乃自媿知使君淺也鄊所見者第論古人得失併法數云爾而極思深詣尤在曆議曆原十三卷論天體星經儀象宿度而正極星之差及星日不入地之謬論驗氣𡻕餘𡻕差日𨇠月離定朔而正元統月一日至晦日之謬論白道交周交食五星而正春秋五行傳之謬論授時之失在攺𡻕實而不攺月策轉終
+  hash: sha256:eb28fd38a4512a897168fc7b3706cec18350ea4eacaf23f67e02eec2239eec9b
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:77a445857e5721dc7c711f618fbde1bda873fb583ab6039719291f139a07e771

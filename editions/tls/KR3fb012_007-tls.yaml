@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/7
+seq: 7
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:bb6fc5e52823aada1211a5b4ca98e825bc42fb8dcfe164289ce5711d315670e0

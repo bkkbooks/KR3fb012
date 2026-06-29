@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/12
+seq: 12
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 曰技至此乎心良苦矣然亦耳而未目之也歲將冬士登日日候表下尺量籍記晷差𥮅冬至應初四日癸巳卯正初刻而曆頒辰下二刻余巳異之從至日又候逮將春𥮅立春應戊寅日亥初三刻而曆頒已卯子正一刻余又異之乃其候也量也𥮅也而首仰天而瞚日而手規地尺度秒分前摹浚驗若合符節余皆目擊其真烏得駴異至此始信其技之果精心云更苦也豈司天者尚未信其歲差當陋時更攺之說耶抑亦耳其説
+  hash: sha256:d2ea23fc90b05960d18363ef996c95490a097ad8627319c147defdb12f8d824c
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:25c640627a1fac2686f3c2b236ce99c63c791e98b5ac4e71780e4ec2e9ae2067

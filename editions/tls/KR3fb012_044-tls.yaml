@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/44
+seq: 44
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以欽天授時爲首務今若此謂𡨚天負時何使斯世斯民不用趨避也則可如用趨避則胡可使昭昭之民蹈昏昏之忌也况係軍國重務乎和而後乃今始知臺司之舛誤非小而我公之有功於天下萬世至弘遠矣和不文敬述公明訓題其後萬曆丁未上元之吉臨洮府同知屬下吏滇南阮聲和頓首拜題
+  hash: sha256:3d46c35cc5b20a01d805a6cdaeeb0d7b69b1bcc11a45c06566856e23907e8b70
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:05974073d2f2be57b1f5e2680a6116c93ea0777646c49322639b6a6d0fdd9b7e

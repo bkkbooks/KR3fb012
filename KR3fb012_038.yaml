@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/38
+seq: 38
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 不可勝言者如從大統十二月二十一日巳卯立春則巳卯為萬曆三十六年正月節為除日立前二十日戊寅為三十五年大寒十二月中之終亦除日為四絶如從郭太史授時曆與余測晷所步十二月二十日戊寅立春則戊寅為三十六年正月節為建日立前十九日丁丑為三十五年大寒十二月中之終亦建日為四絶查欽天監大成曆載十二月戊寅除宜施恩封拜宴會整手足甲上官立劵交易掃舍字不宜出行正月戊寅建不宜出行動土四絶日打上官上梁出行此大統不易之定法也而今
+  hash: sha256:6949f15513f5f88e45b8d4ec3e9bf747d8eb66c28fe8e192b04559cb29543ba7
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:ab461f2e235ddc9f2609223554cd87dd8815ce55f169e73fd75f694643710fb1

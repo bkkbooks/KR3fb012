@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/14
+seq: 14
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 而未目其精若此耶倘目擊其精敢使中楉令國家暦法貽萬萬年之議昔孔孟生周尚𣣔正夏時取千𡻕之至今何故執迷舛误不以上问而亟攺之耶余慨然有感故述其耳目最真者扵士登考澄之端以告海內云同志金陽王聘賢題
+  hash: sha256:89743a5897bc52bc77b2b7e319021576fb9ed4fb03d681f675e081df645da9d7
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:bc9f30dc5f53ec504a1b881b013cac3b00054b178d59d5160569928e6ce88393

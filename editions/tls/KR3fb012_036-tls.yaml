@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/36
+seq: 36
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 觀察邢公按金城和以治粟臯蘭爲屬下吏公著曆書成復出戊申立春考證一帙示和和盥誦竊有請曰曆稱千古絕學自公發之其精微藴奥和固難測然立春爲朞實之首與窮月相禪受者大統且差隔日則監官擇日之吉凶不甲乙顚覆令人靡所適從乎公曰善哉問可易言之余訂古今曆數言天運不言事應大統擇日其事應之驗與否我不敢知第今時所用上自軍國重務下逮民間日用吉凶趨避一切稟命於曆書而立春一差其弊有
+  hash: sha256:7150e7b8ee21d2fccf7203e905d8bf8f8628cccaca0401c89f79f072b2607f01
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:3c1d09761e827e59fbc2c51d557fb3368ee4295afbb28a4606e3ba57e991c605

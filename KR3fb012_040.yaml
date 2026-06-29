@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/40
+seq: 40
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 監曆謬以戊寅之立春正月節為四絶以戊寅之建日為除日丑月戊寅宜施恩封拜等吉應目忌出行乃今建也而非除也一朞之首日也而非絶也正月建寅百事皆忌而以之施恩封拜宴會整手足甲立券交易掃舍宇可乎監𦠓四絶打上官上梁出行監官途皆打去而不知建日自不宜上官上梁若建日原不忌出行而正月之戊寅則不宜出行也十二月十九日為四絶打上官上梁出行監曆宜祭祀不宜出行適偶合者則以丑月建日止宜祭祀餘事皆忌故偶合而非以四絶之正論打去也不寧
+  hash: sha256:1ec711151559d0f7466c0377a543f5bc37578ffa15e505a0553f98d1a84d4e14
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:d37ef0349f8a21003445535c4daad9c430170010b1246a2cea90b771fbd4e102

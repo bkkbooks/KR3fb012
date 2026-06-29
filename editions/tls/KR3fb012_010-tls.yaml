@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 題邢士登戊申立春考證引徃暏孔孟論治首夏時言天取日至知帝王經世時為大扵治曆尤取重然暦法始立春寅為正立春始冬至刻為凖自古星官家能言之國朝大統暦掌之世軄司天未问異議自士登僉憲大梁因日食時刻不相應露章言𡻕差當時更攺上下報可竟為中海內始駴為異问去年士登與余共事金诚出暦律一書立測景一表公暇而與天貫穿今古指精若美丸余乃嘆
+  hash: sha256:7805a535e90dcefc47dfc848e6a3d10867f46a795c1664b59378f5f7ad76414d
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:8c61818ba4700eeece1bb9d9279e904e8e3726c29fdbf201b25a0c266679ab23

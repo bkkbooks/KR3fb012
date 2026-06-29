@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/6
+seq: 6
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 同異乘除測五星四餘有術有圖有問荅而稱唐一行乾度與時消息告譴經数之表𠮓常潜遁之中為㝡善後人得其法而隨時推測之合則従𠮓則攺澤中有火革君子以治曆眀時此非一行之言而聖人之言也又眀年使君視余所為戊申立春考證當在戊寅日亥𥘨曆差在已卯日子正要其所以得之故不越前法因綴数語特詳扵𦾔考以補叙之所缺畧宋儒有言邵子数加一倍法圍碁出洪範九疇之數識者謂似觧不觧英
+  hash: sha256:da77fe2569c9065c7c9f5495423f1dce5b1ea0a03b6ed6a051ab4179b88964fd
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:9e214e2fe35c3a9919c19084dc2a27b2b39ae0037f560d604f81e85d6c4cf6ef

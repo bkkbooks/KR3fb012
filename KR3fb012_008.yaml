@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fb012/tls/v1/juan/8
+seq: 8
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 雄欺人耳余固陋述使君書大指尚掛一漏萬欺則何敢大泌山人李維本寧父
+  hash: sha256:847b9fdbf1e9fdb8df185b87f2fd5e3f22c3236a4ad08fa573ec9ee0684f8d60
+metadata:
+  title: 戊申立春考證
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fb012.xml
+hash: sha256:332282d0b127ada93ad12221b880df7bd9914414942395b9ef3dde40fb098e3b
